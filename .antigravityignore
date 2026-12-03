@@ -1,0 +1,14 @@
+# Chặn file bundle / build dung lượng lớn
+build_payload.js
+*.min.js
+*.min.css
+*.bundle.js
+*.map
+
+# Thư mục phụ thuộc & output tạm
+node_modules/
+dist/
+build/
+.git/
+*.bak
+*.log

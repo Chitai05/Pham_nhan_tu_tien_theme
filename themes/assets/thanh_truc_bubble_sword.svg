@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="54" viewBox="0 0 124 54" fill="none">
+  <defs>
+    <linearGradient id="bsLeafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="45%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="bsLeafB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="bsLeafBright" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+    <linearGradient id="bsBladeUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ccfbf1" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="bsBladeLower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4" />
+      <stop offset="52%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="bsHiltGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="kimLoiGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="swordAura" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Golden Kim Loi arcs cradling the sword along the top-right border -->
+  <g filter="url(#kimLoiGlow)">
+    <path d="M 12,32 L 28,24 L 46,31 L 64,19 L 84,26 L 104,14 L 116,20" stroke="#f59e0b" stroke-width="3.96" stroke-opacity="0.34" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 12,32 L 28,24 L 46,31 L 64,19 L 84,26 L 104,14 L 116,20" stroke="#facc15" stroke-width="1.65" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 12,32 L 28,24 L 46,31 L 64,19 L 84,26 L 104,14 L 116,20" stroke="#fffbeb" stroke-width="0.69" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 46,31 L 40,40" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 46,31 L 40,40" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 46,31 L 40,40" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 84,26 L 92,35" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 84,26 L 92,35" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 84,26 L 92,35" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  <!-- Sleek Miniature Jade Sword angled gently along top-right rail -->
+  
+    <g transform="translate(68, 24) rotate(-17) scale(0.72)" filter="url(#swordAura)">
+      <!-- Luminous Cyan-Jade Sword Aura -->
+      <polygon points="-86,0 -66,-8.5 16,-5.5 16,5.5 -66,8.5" fill="#14b8a6" opacity="0.28" />
+      <polygon points="-84,0 -66,-6.6 15,-4.4 15,4.4 -66,6.6" fill="#5eead4" opacity="0.34" />
+      <!-- Upper Bevel -->
+      <polygon points="-82,0 -65,-4.1 16,-2.6 16,0" fill="url(#bsBladeUpper)" />
+      <!-- Lower Bevel -->
+      <polygon points="-82,0 16,0 16,2.6 -65,4.1" fill="url(#bsBladeLower)" />
+      <!-- Blade Edge Contour & Bright Center Ridge -->
+      <polygon points="-82,0 -65,-4.1 16,-2.6 16,2.6 -65,4.1" fill="none" stroke="#042f2e" stroke-width="0.9" />
+      <line x1="-80" y1="0" x2="16" y2="0" stroke="#ffffff" stroke-width="1.35" opacity="0.99" />
+      <!-- Subtle Gold Lightning Vein on Blade -->
+      <path d="M -56,-0.5 L -42,1.0 L -26,-0.9 L -10,0.7 L 7,-0.4" stroke="#fef08a" stroke-width="0.8" opacity="0.82" fill="none" />
+
+      <!-- Ornate Jade & Gold Guard (Hộ Thủ) -->
+      <path d="M 14,-8.2 Q 19,-8.6 21,-3.2 L 25,-2.9 L 25,2.9 L 21,3.2 Q 19,8.6 14,8.2 L 17,0 Z" fill="url(#bsHiltGold)" stroke="#451a03" stroke-width="0.8" />
+      <path d="M 14,-8.2 Q 11,-4 16,-2.4 M 14,8.2 Q 11,4 16,2.4" stroke="#99f6e4" stroke-width="0.85" fill="none" />
+      <circle cx="19.5" cy="0" r="2.2" fill="#5eead4" stroke="#fef08a" stroke-width="0.75" />
+
+      <!-- Wrapped Jade & Gold Hilt -->
+      <rect x="24.5" y="-2.1" width="19" height="4.2" rx="1.4" fill="#064e3b" stroke="url(#bsHiltGold)" stroke-width="0.85" />
+      <line x1="28.5" y1="-1.9" x2="28.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="32.5" y1="-1.9" x2="32.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="36.5" y1="-1.9" x2="36.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="40.5" y1="-1.9" x2="40.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+
+      <!-- Lotus Pommel -->
+      <circle cx="46" cy="0" r="3.1" fill="url(#bsHiltGold)" stroke="#451a03" stroke-width="0.75" />
+      <circle cx="46" cy="0" r="1.2" fill="#99f6e4" />
+    </g>
+  
+  
+    <g transform="translate(32, 20) rotate(15)">
+      <circle cx="0" cy="0" r="3.0" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="1.7" ry="0.8" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.7" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(64, 30) rotate(-20)">
+      <circle cx="0" cy="0" r="3.8" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.2" ry="1.0" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(104, 16) rotate(0)">
+      <circle cx="0" cy="0" r="3.3" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="1.9" ry="0.9" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.8" fill="#ffffff" />
+    </g>
+  
+</svg>

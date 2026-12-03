@@ -1,0 +1,13 @@
+node_modules/
+*.bak
+.DS_Store
+Thumbs.db
+*.log
+daemon.pid
+silent-start.vbs
+current_screen.png
+modal_screenshot.png
+
+themes/user_media/*
+!themes/user_media/han_lap_ngam_phao_hoa.jpg
+*.mp4

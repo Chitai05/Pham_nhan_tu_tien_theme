@@ -1,0 +1,97 @@
+{
+  "themeName": "Phàm Nhân Tu Tiên",
+  "bubbleName": "Phàm Nhân Tu Tiên",
+  "inputStyle": "thanh_truc",
+  "dimming": 15,
+  "wpEnabled": true,
+  "wpMode": "image",
+  "customWp": "",
+  "customVideo": "user_media/1796303958266_han_lap_va_nam_cung_uyen.mp4",
+  "bootIntro": true,
+  "savedImages": [
+    {
+      "url": "user_media/1796310525967_hoa.jpg",
+      "name": "hoa.jpg",
+      "addedAt": 1796310525998
+    },
+    {
+      "url": "user_media/1796310522432_mai_gia.jpg",
+      "name": "mai gia.jpg",
+      "addedAt": 1796310522456
+    },
+    {
+      "url": "user_media/1796310518731_tong_ngoc.jpg",
+      "name": "tong ngoc.jpg",
+      "addedAt": 1796310518758
+    },
+    {
+      "url": "user_media/1796310515284_ngan_nguyet_V2.jpg",
+      "name": "ngan nguyet V2.jpg",
+      "addedAt": 1796310515321
+    },
+    {
+      "url": "user_media/1796310065844_han_lap_chill.jpg",
+      "name": "han lap chill.jpg",
+      "addedAt": 1796310065865
+    },
+    {
+      "url": "user_media/1796309688034_Ngan_nguyet.jpg",
+      "name": "Ngan nguyet.jpg",
+      "addedAt": 1796309688065
+    }
+  ],
+  "savedVideos": [
+    {
+      "url": "user_media/1796305620468_Thai_thuong_truong_lao.mp4",
+      "name": "Thai thuong truong lao.mp4",
+      "addedAt": 1796305620810
+    },
+    {
+      "url": "user_media/1796303958266_han_lap_va_nam_cung_uyen.mp4",
+      "name": "han lap va nam cung uyen.mp4",
+      "addedAt": 1796303959099
+    },
+    {
+      "url": "user_media/1796303942850_han_lap_va_tieu_tam.mp4",
+      "name": "han lap va tieu tam.mp4",
+      "addedAt": 1796303944382
+    },
+    {
+      "url": "user_media/1796303937257_thien_nam_song_ma.mp4",
+      "name": "thien nam song ma.mp4",
+      "addedAt": 1796303938770
+    },
+    {
+      "url": "user_media/1796303932276_han_lap_ve_tong.mp4",
+      "name": "han lap ve tong.mp4",
+      "addedAt": 1796303932840
+    },
+    {
+      "url": "user_media/1796303909581_han_lap_nguyen_anh.mp4",
+      "name": "han lap nguyen anh.mp4",
+      "addedAt": 1796303911239
+    }
+  ],
+  "taskVoices": [
+    {
+      "url": "user_media/1796308851098_NGAN_NGUYET_XONG_TASK.MP3",
+      "name": "NGAN_NGUYET_XONG_TASK.MP3",
+      "addedAt": 1796308851135
+    }
+  ],
+  "taskVoiceEnabled": true,
+  "taskVoiceVol": 100,
+  "customGreetings": [
+    "Chào mừng chủ nhân trở về"
+  ],
+  "userAvatar": "",
+  "agentAvatar": "",
+  "glassBlur": 0,
+  "avatarSize": 33,
+  "avatarRadius": 50,
+  "sketchReveal": true,
+  "tawaGreeting": true,
+  "customBootVoice": "",
+  "bootVoiceEnabled": true,
+  "customBootVideo": "user_media/1796303932276_han_lap_ve_tong.mp4"
+}

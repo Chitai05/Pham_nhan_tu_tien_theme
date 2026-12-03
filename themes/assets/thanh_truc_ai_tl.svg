@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="110" viewBox="0 0 140 110" fill="none">
+  <defs>
+    <linearGradient id="tlLeafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="45%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="tlLeafB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="tlLeafBright" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+    <linearGradient id="tlBladeUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ccfbf1" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="tlBladeLower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4" />
+      <stop offset="52%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="tlHiltGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="kimLoiGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="swordAura" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Outer-corner tiny bamboo leaves only (text stays 100% clear) -->
+  
+    <g opacity="0.92">
+      <path d="M 24,20 Q 12,8 2,12 Q 12,24 24,20 Z" fill="url(#tlLeafBright)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 21,18 Q 12,13 5,13" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="0.88">
+      <path d="M 22,26 Q 8,32 4,46 Q 18,38 22,26 Z" fill="url(#tlLeafA)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 19,28 Q 12,35 7,42" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  <!-- Golden Kim Loi Lightning arcing tightly around top-left corner -->
+  <g filter="url(#kimLoiGlow)">
+    <path d="M 98,22 L 78,15 L 58,28 L 40,16 L 22,24 L 14,42 L 26,60 L 18,84 L 24,102" stroke="#f59e0b" stroke-width="4.32" stroke-opacity="0.34" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 98,22 L 78,15 L 58,28 L 40,16 L 22,24 L 14,42 L 26,60 L 18,84 L 24,102" stroke="#facc15" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 98,22 L 78,15 L 58,28 L 40,16 L 22,24 L 14,42 L 26,60 L 18,84 L 24,102" stroke="#fffbeb" stroke-width="0.76" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 58,28 L 50,36" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 58,28 L 50,36" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 58,28 L 50,36" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 22,24 L 10,16" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 22,24 L 10,16" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 22,24 L 10,16" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 14,42 L 6,46" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 14,42 L 6,46" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 14,42 L 6,46" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+  
+    <g transform="translate(76, 17) rotate(15)">
+      <circle cx="0" cy="0" r="3.3" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="1.9" ry="0.9" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.8" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(26, 22) rotate(-20)">
+      <circle cx="0" cy="0" r="4.0" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.3" ry="1.1" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(18, 66) rotate(30)">
+      <circle cx="0" cy="0" r="3.0" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="1.7" ry="0.8" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.7" fill="#ffffff" />
+    </g>
+  
+</svg>

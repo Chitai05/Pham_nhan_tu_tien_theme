@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="290" height="96" viewBox="0 0 290 96" fill="none">
+  <defs>
+    <linearGradient id="csLeafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="45%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="csLeafB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="csLeafBright" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+    <linearGradient id="csBladeUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ccfbf1" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="csBladeLower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4" />
+      <stop offset="52%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="csHiltGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="kimLoiGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="swordAura" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Lush Bamboo Leaf Spray at Far Top-Right Corner -->
+  <path d="M 274,14 Q 254,28 236,44" stroke="#064e3b" stroke-width="1.3" fill="none" />
+  
+    <g opacity="1">
+      <path d="M 270,18 Q 246,12 222,20 Q 248,28 270,18 Z" fill="url(#csLeafBright)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 265,18 Q 246,17 228,19" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="1">
+      <path d="M 276,12 Q 266,2 248,2 Q 264,14 276,12 Z" fill="url(#csLeafA)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 272,10 Q 262,5 253,3" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="1">
+      <path d="M 264,28 Q 240,32 224,48 Q 248,42 264,28 Z" fill="url(#csLeafB)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 260,30 Q 243,36 229,45" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="1">
+      <path d="M 278,28 Q 286,44 282,66 Q 268,46 278,28 Z" fill="url(#csLeafBright)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 279,32 Q 282,46 281,60" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="1">
+      <path d="M 272,38 Q 256,52 248,72 Q 266,58 272,38 Z" fill="url(#csLeafA)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 269,42 Q 259,54 252,66" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  <!-- Small drifting bamboo leaves near top-right/left of sword -->
+  
+    <g opacity="0.92">
+      <path d="M 42,16 Q 54,10 68,12 Q 55,20 42,16 Z" fill="url(#csLeafBright)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 46,15 Q 56,13 64,13" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="0.88">
+      <path d="M 164,14 Q 176,6 188,10 Q 176,18 164,14 Z" fill="url(#csLeafA)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 168,13 Q 176,10 184,10" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+
+  <!-- Crackling Golden Kim Loi Lightning behind & around sword -->
+  <g filter="url(#kimLoiGlow)">
+    <path d="M 74,44 L 96,32 L 116,44 L 140,22 L 164,38 L 190,18 L 218,34 L 246,20" stroke="#f59e0b" stroke-width="4.80" stroke-opacity="0.34" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 74,44 L 96,32 L 116,44 L 140,22 L 164,38 L 190,18 L 218,34 L 246,20" stroke="#facc15" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 74,44 L 96,32 L 116,44 L 140,22 L 164,38 L 190,18 L 218,34 L 246,20" stroke="#fffbeb" stroke-width="0.84" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 116,44 L 106,56" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 116,44 L 106,56" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 116,44 L 106,56" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 164,38 L 176,52 L 196,46" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 164,38 L 176,52 L 196,46" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 164,38 L 176,52 L 196,46" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 140,22 L 130,10" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 140,22 L 130,10" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 140,22 L 130,10" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  
+    <path d="M 218,34 L 230,48" stroke="#f59e0b" stroke-width="2.6" stroke-opacity="0.24" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 218,34 L 230,48" stroke="#facc15" stroke-width="1.3" stroke-opacity="0.94" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 218,34 L 230,48" stroke="#fffbeb" stroke-width="0.5" stroke-opacity="0.96" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Long Sleek Glowing Phong Van Kiem (gently angled along top-right rail) -->
+  
+    <g transform="translate(172, 42) rotate(-16) scale(1.15)" filter="url(#swordAura)">
+      <!-- Luminous Cyan-Jade Sword Aura -->
+      <polygon points="-86,0 -66,-8.5 16,-5.5 16,5.5 -66,8.5" fill="#14b8a6" opacity="0.28" />
+      <polygon points="-84,0 -66,-6.6 15,-4.4 15,4.4 -66,6.6" fill="#5eead4" opacity="0.34" />
+      <!-- Upper Bevel -->
+      <polygon points="-82,0 -65,-4.1 16,-2.6 16,0" fill="url(#csBladeUpper)" />
+      <!-- Lower Bevel -->
+      <polygon points="-82,0 16,0 16,2.6 -65,4.1" fill="url(#csBladeLower)" />
+      <!-- Blade Edge Contour & Bright Center Ridge -->
+      <polygon points="-82,0 -65,-4.1 16,-2.6 16,2.6 -65,4.1" fill="none" stroke="#042f2e" stroke-width="0.9" />
+      <line x1="-80" y1="0" x2="16" y2="0" stroke="#ffffff" stroke-width="1.35" opacity="0.99" />
+      <!-- Subtle Gold Lightning Vein on Blade -->
+      <path d="M -56,-0.5 L -42,1.0 L -26,-0.9 L -10,0.7 L 7,-0.4" stroke="#fef08a" stroke-width="0.8" opacity="0.82" fill="none" />
+
+      <!-- Ornate Jade & Gold Guard (Hộ Thủ) -->
+      <path d="M 14,-8.2 Q 19,-8.6 21,-3.2 L 25,-2.9 L 25,2.9 L 21,3.2 Q 19,8.6 14,8.2 L 17,0 Z" fill="url(#csHiltGold)" stroke="#451a03" stroke-width="0.8" />
+      <path d="M 14,-8.2 Q 11,-4 16,-2.4 M 14,8.2 Q 11,4 16,2.4" stroke="#99f6e4" stroke-width="0.85" fill="none" />
+      <circle cx="19.5" cy="0" r="2.2" fill="#5eead4" stroke="#fef08a" stroke-width="0.75" />
+
+      <!-- Wrapped Jade & Gold Hilt -->
+      <rect x="24.5" y="-2.1" width="19" height="4.2" rx="1.4" fill="#064e3b" stroke="url(#csHiltGold)" stroke-width="0.85" />
+      <line x1="28.5" y1="-1.9" x2="28.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="32.5" y1="-1.9" x2="32.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="36.5" y1="-1.9" x2="36.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+      <line x1="40.5" y1="-1.9" x2="40.5" y2="1.9" stroke="#facc15" stroke-width="0.85" />
+
+      <!-- Lotus Pommel -->
+      <circle cx="46" cy="0" r="3.1" fill="url(#csHiltGold)" stroke="#451a03" stroke-width="0.75" />
+      <circle cx="46" cy="0" r="1.2" fill="#99f6e4" />
+    </g>
+  
+
+  <!-- Glowing Golden Sparks -->
+  
+    <g transform="translate(28, 28) rotate(-20)">
+      <circle cx="0" cy="0" r="3.8" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.2" ry="1.0" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(104, 28) rotate(15)">
+      <circle cx="0" cy="0" r="4.3" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.5" ry="1.2" fill="#fef08a" />
+      <circle cx="0" cy="0" r="1.0" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(156, 52) rotate(-30)">
+      <circle cx="0" cy="0" r="4.5" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.6" ry="1.2" fill="#fef08a" />
+      <circle cx="0" cy="0" r="1.0" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(210, 20) rotate(25)">
+      <circle cx="0" cy="0" r="4.0" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.3" ry="1.1" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(254, 58) rotate(10)">
+      <circle cx="0" cy="0" r="3.8" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.2" ry="1.0" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+</svg>

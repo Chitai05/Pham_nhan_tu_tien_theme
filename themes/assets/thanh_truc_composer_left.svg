@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="88" viewBox="0 0 132 88" fill="none">
+  <defs>
+    <linearGradient id="clLeafA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a7f3d0" />
+      <stop offset="45%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+    <linearGradient id="clLeafB" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </linearGradient>
+    <linearGradient id="clLeafBright" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+    <linearGradient id="clBladeUpper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ccfbf1" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <linearGradient id="clBladeLower" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#99f6e4" />
+      <stop offset="52%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="clHiltGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="45%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#78350f" />
+    </linearGradient>
+    <filter id="kimLoiGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="swordAura" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.0" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Left Corner Drifting Bamboo Leaves & Qi Swirl -->
+  
+    <g opacity="0.92">
+      <path d="M 42,16 Q 56,8 72,12 Q 56,20 42,16 Z" fill="url(#clLeafBright)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 46,15 Q 57,12 67,12" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="0.9">
+      <path d="M 14,50 Q 26,64 42,74 Q 26,54 14,50 Z" fill="url(#clLeafA)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 18,54 Q 28,62 38,71" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  
+    <g opacity="0.85">
+      <path d="M 10,44 Q 2,34 4,22 Q 14,34 10,44 Z" fill="url(#clLeafB)" stroke="#022c22" stroke-width="0.55" stroke-linejoin="round" />
+      <path d="M 9,41 Q 6,33 5,25" stroke="#d1fae5" stroke-width="0.55" stroke-opacity="0.76" fill="none" stroke-linecap="round" />
+    </g>
+  
+  <!-- Luminous Qi Swirl hugging left rounded glass edge -->
+  <path d="M 38,24 C 14,24 6,42 16,60 C 24,74 44,78 68,78" stroke="#5eead4" stroke-opacity="0.72" stroke-width="2.8" fill="none" stroke-linecap="round" />
+  <path d="M 34,26 C 14,27 9,43 18,58 C 26,71 44,75 64,75" stroke="#ffffff" stroke-opacity="0.80" stroke-width="1.0" fill="none" stroke-linecap="round" />
+  
+    <g transform="translate(26, 30) rotate(20)">
+      <circle cx="0" cy="0" r="3.5" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.0" ry="1.0" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.8" fill="#ffffff" />
+    </g>
+  
+    <g transform="translate(16, 62) rotate(-15)">
+      <circle cx="0" cy="0" r="3.8" fill="#f59e0b" opacity="0.30" />
+      <ellipse cx="0" cy="0" rx="2.2" ry="1.0" fill="#fef08a" />
+      <circle cx="0" cy="0" r="0.9" fill="#ffffff" />
+    </g>
+  
+</svg>
