@@ -16,6 +16,14 @@ Giao diện tùy biến (Custom Theme Mod) dành cho **Google Antigravity IDE**,
 - **Voice thông báo xong task:** Tự động phát âm thanh/giọng nói khi Agent hoàn thành nhiệm vụ.
 
 ---
+## Screenshots / Preview
+<img width="1918" height="1017" alt="SANH" src="https://github.com/user-attachments/assets/0471fa20-a53c-42c6-aeab-ddfd4750905c" />
+
+<img width="1122" height="885" alt="KHO HIEU UNG" src="https://github.com/user-attachments/assets/b0643ce0-8174-4253-a38a-fe746392e210" />
+
+https://github.com/user-attachments/assets/b43f46a1-2906-47ab-a082-1a7d6263f34a
+
+
 ---
 
 ## Hướng dẫn cài đặt / Installation
