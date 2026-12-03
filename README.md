@@ -47,6 +47,16 @@ node scripts/build_payload.js
 
 ---
 
+## Tải thêm Gói Video Động (Live Wallpapers Pack)
+
+Để giữ dung lượng repository nhẹ khi tải về, các video nền động (`.mp4`) chất lượng gốc được phát hành riêng trên mục **GitHub Releases**:
+
+1. Truy cập trang Releases: [Pham_Nhan_Tu_Tien_Live_Wallpapers.zip](https://github.com/Chitai05/Pham_nhan_tu_tien_theme/releases)
+2. Tải tệp `Pham_Nhan_Tu_Tien_Live_Wallpapers.zip`.
+3. Giải nén toàn bộ các tệp `.mp4` vào thư mục `themes/user_media/` bên trong repo (hoặc mở **Custom Theme Studio** và chọn trực tiếp video bằng nút **"Chọn Ảnh / Video"**).
+
+---
+
 ## Mở Custom Theme Studio / How to Customize
 
 - Bên trong Antigravity IDE, mở **Custom Theme Studio** từ nút/biểu tượng giao diện trên thanh công cụ (hoặc phím tắt cấu hình).
